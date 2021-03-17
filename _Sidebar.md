@@ -1,5 +1,5 @@
 <!--ts-->
- - [Build](hhttps://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Build)
+ - [Build](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Build)
    - [Requirements](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Build#Requirements)
    - [Windows](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Build#Windows)
      - [Installing Java](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Build#installing-java)
