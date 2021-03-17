@@ -2,7 +2,7 @@ Follow compiling installation steps without **Maven** section.
 # Requirements
 - **Java SE JDK 15** ([OracleJDK](https://jdk.java.net/15/), [OpenJDK](https://openjdk.java.net/projects/jdk/15/))
 ## Backend
-### Windows self contained installer
+### Windows self-contained installer
  - Download the executable file from [**Release page**](https://github.com/PiroX4256/SE2-Piemonti-Pirovano-Sonnino/releases) on our Github repo.
  - Install it following the wizard installation tool.
  - Navigate to the installation directory (usually `C:\Program Files\clupServer`).
