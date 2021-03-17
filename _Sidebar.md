@@ -15,10 +15,15 @@
      - [Installing Maven](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Build#installing-maven-2)
    - [Compiling the source files](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Build#compiling-the-source-files)
      - [Why am I skipping maven test phase?](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Build#why-am-i-skipping-maven-test-phase)
-
-
-
-
-
-
+ - [Installation](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation)
+   - [Requirements](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#Requirements)
+   - [Backend](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#Backend)
+     - [Windows self-contained installer](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#windows-self-contained-installer)
+       - [Spring.datasource](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#springdatasource)
+       - [Spring.mail](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#springmail)
+       - [Server.port](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#serverport)
+     - [Cross-platform JAR Package](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#cross-platform-jar-package)
+   - [Mobile Application](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#mobile-application)
+     - [Store Builds](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#store-builds)
+     - [Github Builds (Android only)](https://github.com/S0NN1/SE2-Piemonti-Pirovano-Sonnino/wiki/Installation#github-builds-android-only)
 <!--te-->
